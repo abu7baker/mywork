@@ -1,0 +1,108 @@
+# ==============================================
+# Python
+# ==============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ==============================================
+# Virtual Environments
+# ==============================================
+.venv/
+.venv-1/
+venv/
+env/
+ENV/
+
+# ==============================================
+# ChromeDriver & Browser Files
+# ==============================================
+chromedriver.exe
+chromedriver.exe.*
+chromedriver-win64/
+chrome_profiles_teams/
+
+# ==============================================
+# Logs & Cache
+# ==============================================
+*.log
+*.pkl
+__pycache__/
+.cache/
+debug_logs/
+
+# ==============================================
+# Sensitive / Personal Data
+# ==============================================
+*.xlsx
+*.pdf
+*.docx
+send_to_colleague_list.txt
+students_check.txt
+chrome_search.txt
+links_check.txt
+labels.txt
+الخطاء.txt
+يوم*.txt
+_tmp_cols.txt
+
+# ==============================================
+# Temporary / Debug Files
+# ==============================================
+debug_*.py
+1AF3CF60
+36D28F60
+55B3CF60
+D33CBF60
+*.bak
+*.new
+login_page.html
+
+# ==============================================
+# Personal Documents & Media
+# ==============================================
+*.png
+*.svg
+*.jpg
+*.jpeg
+الواجبات_المحمّلة/
+واجبات/
+الاعذار/
+*.drawio
+*.drawio.png
+حل_*.pdf
+حل_*.docx
+إبراهيم*.pdf
+كتاب*.pdf
+منصة*.pdf
+منصة*.docx
+المستخدم.png
+الواجب*.png
+الجامعه.svg
+C44ztE3kc22Hyb7VPMP7CPbeDBYB4qnMUMNkHMe8.pdf
+
+# ==============================================
+# IDE & Tool Settings
+# ==============================================
+.vscode/
+.agents/
+.claude/
+.idea/
+*.swp
+*.swo
+~$*
+
+# ==============================================
+# OS Files
+# ==============================================
+Thumbs.db
+.DS_Store
+desktop.ini
